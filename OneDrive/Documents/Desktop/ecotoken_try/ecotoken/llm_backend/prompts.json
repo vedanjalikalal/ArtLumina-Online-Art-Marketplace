@@ -1,0 +1,126 @@
+{
+  "pranayaa23241a6140@grietcollege.com": [
+    {
+      "id": 1,
+      "name": "Hi hello how are you",
+      "original": "Hi hello how are you",
+      "compressed": "Hi hello"
+    },
+    {
+      "id": 2,
+      "name": "hey how you doin",
+      "original": "hey how you doin",
+      "compressed": "hey how"
+    },
+    {
+      "id": 3,
+      "name": "how to implement full stack ap...",
+      "original": "how to implement full stack app",
+      "compressed": "implement full stack"
+    },
+    {
+      "id": 4,
+      "name": "jdfnnik n",
+      "original": "jdfnnik n",
+      "compressed": ""
+    },
+    {
+      "id": 5,
+      "name": "jdfnnik n",
+      "original": "jdfnnik n",
+      "compressed": ""
+    },
+    {
+      "id": 6,
+      "name": "c m fcn",
+      "original": "c m fcn",
+      "compressed": "m"
+    },
+    {
+      "id": 7,
+      "name": "fncnkdhv,",
+      "original": "fncnkdhv,",
+      "compressed": ""
+    },
+    {
+      "original": "sdnjcdjncck,m",
+      "compressed": "",
+      "origin_tokens": 1,
+      "compressed_tokens": 0,
+      "energy": {
+        "before": 0.002,
+        "after": 0.0,
+        "saved": 0.002
+      },
+      "water": {
+        "before": 0.001,
+        "after": 0.0,
+        "saved": 0.001
+      }
+    },
+    {
+      "original": "Hello everyone,\r\nWe chose this project because we wanted to reduce the unnecessary use of energy and resources in AI tools.\r\n\r\nEvery time we use AI like ChatGPT or Gemini, a lot of tokens are processed. This uses electricity and water in data centers. When millions of people do this every day, it causes a big environmental impact.\r\n\r\nOur project solves this by optimizing or compressing prompts before sending them to the AI. It keeps the meaning the same but makes the prompt shorter and more efficient.\r\n\r\nWe also built a dashboard that shows how many tokens, energy, and water are saved after optimization.\r\n\r\nSo our main goal is to make AI usage more eco-friendly and efficient \u2014 saving energy, water, and time with every optimized prompt.",
+      "compressed": "chose project reduce use energy resources in AI tools. AI like ChatGPT Gemini tokens processed uses electricity water in data centers millions causes environmental impact. project solves optimizing prompts before AI keeps meaning same prompt shorter efficient. built dashboard tokens energy water saved after optimization. goal make AI usage eco - friendly efficient saving energy water time with optimized prompt",
+      "origin_tokens": 127,
+      "compressed_tokens": 60,
+      "energy": {
+        "before": 0.254,
+        "after": 0.12,
+        "saved": 0.134
+      },
+      "water": {
+        "before": 0.127,
+        "after": 0.06,
+        "saved": 0.067
+      }
+    },
+    {
+      "original": "Hello everyone,\r\nWe chose this project because we wanted to reduce the unnecessary use of energy and resources in AI tools.\r\n\r\nEvery time we use AI like ChatGPT or Gemini, a lot of tokens are processed. This uses electricity and water in data centers. When millions of people do this every day, it causes a big environmental impact.\r\n\r\nOur project solves this by optimizing or compressing prompts before sending them to the AI. It keeps the meaning the same but makes the prompt shorter and more efficient.\r\n\r\nWe also built a dashboard that shows how many tokens, energy, and water are saved after optimization.\r\n\r\nSo our main goal is to make AI usage more eco-friendly and efficient \u2014 saving energy, water, and time with every optimized prompt.",
+      "compressed": "chose project reduce use energy resources in AI tools. AI like ChatGPT Gemini tokens processed uses electricity water in data centers millions causes environmental impact. project solves optimizing prompts before AI keeps meaning same prompt shorter efficient. built dashboard tokens energy water saved after optimization. goal make AI usage eco - friendly efficient saving energy water time with optimized prompt",
+      "origin_tokens": 127,
+      "compressed_tokens": 60,
+      "energy": {
+        "before": 0.254,
+        "after": 0.12,
+        "saved": 0.134
+      },
+      "water": {
+        "before": 0.127,
+        "after": 0.06,
+        "saved": 0.067
+      }
+    },
+    {
+      "original": "Hello everyone,\r\nWe chose this project because we wanted to reduce the unnecessary use of energy and resources in AI tools.\r\n\r\nEvery time we use AI like ChatGPT or Gemini, a lot of tokens are processed. This uses electricity and water in data centers. When millions of people do this every day, it causes a big environmental impact.\r\n\r\nOur project solves this by optimizing or compressing prompts before sending them to the AI. It keeps the meaning the same but makes the prompt shorter and more efficient.\r\n\r\nWe also built a dashboard that shows how many tokens, energy, and water are saved after optimization.\r\n\r\nSo our main goal is to make AI usage more eco-friendly and efficient \u2014 saving energy, water, and time with every optimized prompt.",
+      "compressed": "chose project reduce use energy resources in AI tools. AI like ChatGPT Gemini tokens processed uses electricity water in data centers millions causes environmental impact. project solves optimizing prompts before AI keeps meaning same prompt shorter efficient. built dashboard tokens energy water saved after optimization. goal make AI usage eco - friendly efficient saving energy water time with optimized prompt",
+      "origin_tokens": 127,
+      "compressed_tokens": 60,
+      "energy": {
+        "before": 0.254,
+        "after": 0.12,
+        "saved": 0.134
+      },
+      "water": {
+        "before": 0.127,
+        "after": 0.06,
+        "saved": 0.067
+      }
+    },
+    {
+      "original": "Hello everyone,\r\nWe chose this project because we wanted to reduce the unnecessary use of energy and resources in AI tools.\r\n\r\nEvery time we use AI like ChatGPT or Gemini, a lot of tokens are processed. This uses electricity and water in data centers. When millions of people do this every day, it causes a big environmental impact.\r\n\r\nOur project solves this by optimizing or compressing prompts before sending them to the AI. It keeps the meaning the same but makes the prompt shorter and more efficient.\r\n\r\nWe also built a dashboard that shows how many tokens, energy, and water are saved after optimization.\r\n\r\nSo our main goal is to make AI usage more eco-friendly and efficient \u2014 saving energy, water, and time with every optimized prompt.",
+      "compressed": "chose project reduce use energy resources in AI tools. AI like ChatGPT Gemini tokens processed uses electricity water in data centers millions causes environmental impact. project solves optimizing prompts before AI keeps meaning same prompt shorter efficient. built dashboard tokens energy water saved after optimization. goal make AI usage eco - friendly efficient saving energy water time with optimized prompt",
+      "origin_tokens": 127,
+      "compressed_tokens": 60,
+      "energy": {
+        "before": 0.254,
+        "after": 0.12,
+        "saved": 0.134
+      },
+      "water": {
+        "before": 0.127,
+        "after": 0.06,
+        "saved": 0.067
+      }
+    }
+  ]
+}
